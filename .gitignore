@@ -1,0 +1,13 @@
+# Repository for yarol (origin: usaturn/reso-world-yarol, public).
+# Generated or session-bound files stay out: environments, caches, ResoLoop state, bundles and build outputs.
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.resoloop/
+.worktrees/
+.superpowers/
+.claude/settings.local.json
+tmp/
+content/
+artifacts/
